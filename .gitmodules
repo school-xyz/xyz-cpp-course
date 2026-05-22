@@ -1,0 +1,3 @@
+[submodule "rogalique"]
+	path = rogalique
+	url = git@github.com:school-xyz/rogalique.git
